@@ -7,6 +7,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+import utils.transport
+import utils.session
 OUT_DIR = Path(__file__).resolve().parents[1] / "public" / "textures"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
